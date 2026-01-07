@@ -1,0 +1,20 @@
+# LangGraph Swarm Multi-Agent System Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core LangGraph and Swarm
+langgraph>=0.2.0
+langgraph-swarm>=0.1.0
+
+# LangChain core components
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langchain-core>=0.3.0
+
+# OpenAI SDK (for direct API access if needed)
+openai>=1.50.0
+
+# Type hints and utilities
+typing_extensions>=4.12.0
+
+# For environment variable management
+python-dotenv>=1.0.0
