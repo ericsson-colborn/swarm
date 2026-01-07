@@ -18,3 +18,6 @@ typing_extensions>=4.12.0
 
 # For environment variable management
 python-dotenv>=1.0.0
+
+# Chainlit UI for visualization
+chainlit>=1.0.0
